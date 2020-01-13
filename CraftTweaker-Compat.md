@@ -1,7 +1,7 @@
-# Add Extractor Recipe
+Add Extractor Recipe
 mods.mysticaladaptations.SeedExtractor.addExtractorRecipe(String[] inputs, IItemStack result, int tier);
 
-# Remove Extractor Recipe
+Remove Extractor Recipe
 mods.mysticaladaptations.SeedExtractor.removeExtractorRecipe(IItemStack result);
 
 
