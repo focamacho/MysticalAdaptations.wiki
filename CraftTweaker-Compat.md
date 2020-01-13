@@ -7,7 +7,7 @@
 `mods.mysticaladaptations.SeedExtractor.removeExtractorRecipe(IItemStack result);`
 
 
-* _**Script examples:**_
+# _**Script examples:**_
 * **Block Example:**
 
 `mods.mysticaladaptations.SeedExtractor.removeExtractorRecipe(<mysticalagriculture:dirt_seeds>);`
